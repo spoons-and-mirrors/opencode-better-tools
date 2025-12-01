@@ -1,0 +1,14 @@
+{
+  "name": "better-tools",
+  "version": "0.0.1",
+  "type": "module",
+  "exports": {
+    ".": "./index.ts"
+  },
+  "dependencies": {
+    "@opencode-ai/plugin": "^1.0.126"
+  },
+  "devDependencies": {
+    "@types/node": "^24.10.1"
+  }
+}
